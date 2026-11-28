@@ -1,7 +1,7 @@
 # 💫 About Me
 
 <p align="center">
-  <img src="about-me.svg" alt="Davidqava About Me" />
+  <img src="about-me.svg?v=2" alt="Davidqava About Me" />
 </p>
 
 ---
@@ -74,7 +74,6 @@
     <img alt="Bomberman Contribution Graph" src="https://raw.githubusercontent.com/Davidqava/Davidqava/output/bomberman-contribution-graph.svg">
   </picture>
 </p>
-
 
 # 👀 Profile Views
 
