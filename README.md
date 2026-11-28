@@ -90,8 +90,6 @@ Always learning, building, and improving.
   </picture>
 </p>
 
-_Generated with [Pacman Contribution Graph](https://github.com/abozanona/pacman-contribution-graph)_
-
 ---
 
 # 👀 Profile Views
