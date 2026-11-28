@@ -1,4 +1,4 @@
-# 💫 About Me
+
 
 <p align="center">
   <img src="about-me.svg?v=2" alt="Davidqava About Me" />
