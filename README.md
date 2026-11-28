@@ -70,12 +70,31 @@ Always learning, building, and improving.
 
 # 🎮 GitHub Contribution Game
 
+### 🟡 Pac-Man
+
 <p align="center">
-  <img src="./assets/contribution-game.svg" width="100%" alt="GitHub Contribution Game"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Davidqava/Davidqava/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Davidqava/Davidqava/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Davidqava/Davidqava/output/pacman-contribution-graph.svg">
+  </picture>
 </p>
+
+### 💣 Bomberman
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Davidqava/Davidqava/output/bomberman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Davidqava/Davidqava/output/bomberman-contribution-graph.svg">
+    <img alt="Bomberman Contribution Graph" src="https://raw.githubusercontent.com/Davidqava/Davidqava/output/bomberman-contribution-graph.svg">
+  </picture>
+</p>
+
+_Generated with [Pacman Contribution Graph](https://github.com/abozanona/pacman-contribution-graph)_
 
 ---
 
 # 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=Davidqava&icon=0&color=36BCF7)
+
