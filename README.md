@@ -1,23 +1,8 @@
-
 # 💫 About Me
 
-Hi! I'm David, an Informatics Engineering student with a strong interest in Cybersecurity, particularly Security Operations (SOC), Blue Team, and DevSecOps.
-
-I'm passionate about understanding how systems work, identifying security vulnerabilities, monitoring threats, and building secure applications and infrastructure.
-
-### 🎯 Currently Exploring
-- Cybersecurity & SOC Operations
-- Blue Team & Threat Detection
-- Linux System Administration
-- Networking & Network Security
-- DevSecOps & Secure Software Development
-- Cloud & Infrastructure Security
-
-I enjoy learning through hands-on labs, experimenting with technologies, and building practical projects to improve my technical skills.
-
-My goal is to become a cybersecurity professional who understands both system infrastructure and application security.
-
-Always learning, building, and improving.
+<p align="center">
+  <img src="about-me.svg" alt="Davidqava About Me" />
+</p>
 
 ---
 
@@ -90,9 +75,7 @@ Always learning, building, and improving.
   </picture>
 </p>
 
----
 
 # 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=Davidqava&icon=0&color=36BCF7)
-
